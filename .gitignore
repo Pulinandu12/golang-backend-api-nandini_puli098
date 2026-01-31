@@ -1,0 +1,9 @@
+# Binaries
+/bin/
+/vendor/
+
+# Environment files
+.env
+
+# OS files
+.DS_Store
